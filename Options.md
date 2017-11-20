@@ -1,4 +1,5 @@
 * -h : help
-* -v : verbose
+* -i : 
+* -v : version
 * -f : fake run
 * -d : debug mode
